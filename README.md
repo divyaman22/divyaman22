@@ -14,7 +14,6 @@ Computer Science Undergraduate | Aspiring Software Developer
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science undergraduate
-- 🌱 Currently learning Python and DSA
 - 🤖 Interested in AI and Data Science
 - 💻 Exploring software development
 - 🚀 Building projects and improving my skills
@@ -41,7 +40,6 @@ An academic project focused on educational technology.
 
 - [ ] Python Fundamentals
 - [ ] Object-Oriented Programming
-- [ ] Data Structures and Algorithms
 - [ ] SQL and Databases
 - [ ] Data Analytics
 - [ ] Machine Learning
