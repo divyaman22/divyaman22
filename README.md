@@ -65,7 +65,6 @@ An academic project focused on educational technology and improving the student 
 | :--- | :--- |
 | Python Fundamentals | 🔄 In Progress |
 | Object-Oriented Programming | 📌 Upcoming |
-| Data Structures & Algorithms | 📌 Planned |
 | SQL & Databases | 📌 Planned |
 | Data Analytics | 🎯 Future Goal |
 | Machine Learning | 🎯 Future Goal |
